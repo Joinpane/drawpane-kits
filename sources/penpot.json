@@ -4246,6 +4246,27 @@
       "updated": null
     },
     {
+      "id": "penpot-hub-xero-emoji",
+      "name": "Xero Emoji",
+      "provider": "penpot",
+      "kind": "other",
+      "categories": [],
+      "description": "30 frequently used emoji from Xero Emoji, an original set of all 3,963 fully-qualified emoji of Unicode 18.0, drawn by Max Infeld. Full set: https://github.com/maximusmaximus/xeroemoji  Demos: https://maximusmaximus.github.io/xeroemoji/demos/  License: CC BY 4.0, credit \"Xero Emoji by Max Infeld, CC BY 4.0\".",
+      "author": {
+        "name": "Max Infeld / Xerographer Fonts"
+      },
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": "https://penpot.app/penpothub/libraries-templates/xero-emoji",
+        "repository": null
+      },
+      "licence": null,
+      "file": null,
+      "cover": "https://site-assets.plasmic.app/c46e84a46f2589acc06172d70bba3986.png",
+      "published": "2026-11-21",
+      "updated": "2026-11-21"
+    },
+    {
       "id": "penpot-zest-icons",
       "name": "Zest icons",
       "provider": "penpot",
