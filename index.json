@@ -13,7 +13,7 @@
       "name": "Penpot's libraries and templates hub",
       "page": "https://penpot.app/penpothub/libraries-templates",
       "repository": "https://github.com/penpot/penpot-files",
-      "count": 149
+      "count": 150
     }
   ],
   "kits": [
@@ -3458,6 +3458,29 @@
       "cover": "https://site-assets.plasmic.app/bb54c2987ba1a422e16ea3880ba02170.webp",
       "published": "2025-02-04",
       "updated": "2025-02-04"
+    },
+    {
+      "id": "penpot-hub-sauna-banya-icons-72-icon-components",
+      "name": "Sauna & Banya Icons — 72 icon components",
+      "provider": "penpot",
+      "kind": "icons",
+      "categories": [
+        "Icon set"
+      ],
+      "description": "A small icon library for anything about sauna culture: spa and gym websites, sauna booking apps, wellness blogs, sauna builders' catalogs, signage and printables. It has 36 line icons and 36 filled icons on a 24 px grid, all ready as named Penpot components (Line / ... and Filled / ...), plus a small color palette. It covers sauna hats, stove with stones, bucket and ladle, birch whisk, thermometer, hygrometer, sand timer, bench, steam, löyly, cold plunge, hot tub, sauna cabin, barrel sauna, hammam, towel, robe, slippers and more. Free for personal and commercial use under CC BY 4.0 (credit: Icons by DIVELUX). SVG sources: github.com/divelux/sauna-icons",
+      "author": {
+        "name": "DIVELUX"
+      },
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": "https://penpot.app/penpothub/libraries-templates/sauna-banya-icons-72-icon-components",
+        "repository": null
+      },
+      "licence": null,
+      "file": null,
+      "cover": "https://site-assets.plasmic.app/4714e6cff904d2b507ed0f8f2046717f.png",
+      "published": "2026-11-29",
+      "updated": "2026-11-29"
     },
     {
       "id": "penpot-hub-sewlore-sewing-symbols-and-measurement-diagrams",
