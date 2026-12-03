@@ -191,7 +191,13 @@
         "repository": null
       },
       "licence": null,
-      "file": null,
+      "file": {
+        "url": "https://github.com/penpot/penpot-files/lunarness-accessory-measurement-closure-kit-interactive.penpot",
+        "format": "penpot",
+        "bytes": null,
+        "gitSha1": null,
+        "container": null
+      },
       "cover": "https://site-assets.plasmic.app/c63be3570fa5b68c39da4f33f13ffba3.png",
       "published": "2026-10-11",
       "updated": "2026-10-11"
@@ -855,10 +861,41 @@
         "repository": null
       },
       "licence": null,
-      "file": null,
+      "file": {
+        "url": "https://github.com/penpot/penpot-files/Classic-Resume-ReadableResume.penpot",
+        "format": "penpot",
+        "bytes": null,
+        "gitSha1": null,
+        "container": null
+      },
       "cover": "https://site-assets.plasmic.app/dc25d13c381795a8ca85f9f8576aa2e8.png",
       "published": "2026-10-18",
       "updated": "2026-10-18"
+    },
+    {
+      "id": "penpot-classic-resume-readableresume",
+      "name": "Classic-Resume-ReadableResume",
+      "provider": "penpot",
+      "kind": "other",
+      "categories": [],
+      "description": null,
+      "author": null,
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": null,
+        "repository": "https://github.com/penpot/penpot-files/blob/main/Classic-Resume-ReadableResume.penpot"
+      },
+      "licence": null,
+      "file": {
+        "url": "https://penpot.github.io/penpot-files/Classic-Resume-ReadableResume.penpot",
+        "format": "penpot",
+        "bytes": 1206367,
+        "gitSha1": "daa90a3718d85e5842d764d465655209700dae97",
+        "container": "zip"
+      },
+      "cover": null,
+      "published": null,
+      "updated": null
     },
     {
       "id": "penpot-cocomaterial",
@@ -2167,7 +2204,13 @@
         "repository": null
       },
       "licence": null,
-      "file": null,
+      "file": {
+        "url": "https://github.com/penpot/penpot-files/Idraaak%20Privacy%20UI%20Kit.penpot",
+        "format": "penpot",
+        "bytes": null,
+        "gitSha1": null,
+        "container": null
+      },
       "cover": "https://site-assets.plasmic.app/e67fae9afc68e6230a25be6af497676e.jpg",
       "published": "2026-10-11",
       "updated": "2026-10-11"
@@ -3463,10 +3506,41 @@
         "repository": null
       },
       "licence": null,
-      "file": null,
+      "file": {
+        "url": "https://github.com/penpot/penpot-files/sauna-banya-icons.penpot",
+        "format": "penpot",
+        "bytes": null,
+        "gitSha1": null,
+        "container": null
+      },
       "cover": "https://site-assets.plasmic.app/4714e6cff904d2b507ed0f8f2046717f.png",
       "published": "2026-11-29",
       "updated": "2026-11-29"
+    },
+    {
+      "id": "penpot-sauna-banya-icons",
+      "name": "sauna-banya-icons",
+      "provider": "penpot",
+      "kind": "other",
+      "categories": [],
+      "description": null,
+      "author": null,
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": null,
+        "repository": "https://github.com/penpot/penpot-files/blob/main/sauna-banya-icons.penpot"
+      },
+      "licence": null,
+      "file": {
+        "url": "https://penpot.github.io/penpot-files/sauna-banya-icons.penpot",
+        "format": "penpot",
+        "bytes": 1100577,
+        "gitSha1": "4963eb5c8a235e99f341066a5a445555592a0ee1",
+        "container": "zip"
+      },
+      "cover": null,
+      "published": null,
+      "updated": null
     },
     {
       "id": "penpot-hub-sewlore-sewing-symbols-and-measurement-diagrams",
@@ -3484,10 +3558,41 @@
         "repository": null
       },
       "licence": null,
-      "file": null,
+      "file": {
+        "url": "https://github.com/penpot/penpot-files/native-export-about-fixed.penpot",
+        "format": "penpot",
+        "bytes": null,
+        "gitSha1": null,
+        "container": null
+      },
       "cover": "https://site-assets.plasmic.app/5a23dd9b01cd41495ed152d135be2256.png",
       "published": "2026-10-10",
       "updated": "2026-10-10"
+    },
+    {
+      "id": "penpot-shadcn-ui-for-penpot",
+      "name": "shadcn_ui for Penpot",
+      "provider": "penpot",
+      "kind": "other",
+      "categories": [],
+      "description": null,
+      "author": null,
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": null,
+        "repository": "https://github.com/penpot/penpot-files/blob/main/shadcn_ui%20for%20Penpot.penpot"
+      },
+      "licence": null,
+      "file": {
+        "url": "https://penpot.github.io/penpot-files/shadcn_ui%20for%20Penpot.penpot",
+        "format": "penpot",
+        "bytes": 11405358,
+        "gitSha1": "9f2bbb87beb112a7a0ca355b96384171e755384f",
+        "container": "zip"
+      },
+      "cover": null,
+      "published": null,
+      "updated": null
     },
     {
       "id": "penpot-hub-shadcn-ui-components",
@@ -3508,7 +3613,13 @@
         "repository": null
       },
       "licence": null,
-      "file": null,
+      "file": {
+        "url": "https://github.com/penpot/penpot-files/@shadcn_ui%20-%20Design%20System%20(Community).penpot",
+        "format": "penpot",
+        "bytes": null,
+        "gitSha1": null,
+        "container": null
+      },
       "cover": "https://site-assets.plasmic.app/5e7f80a4ee25d89ad4b4bbee78d52ac0.png",
       "published": "2026-11-17",
       "updated": "2026-11-17"
@@ -4269,6 +4380,31 @@
       "updated": null
     },
     {
+      "id": "penpot-xero-emoji",
+      "name": "Xero Emoji",
+      "provider": "penpot",
+      "kind": "other",
+      "categories": [],
+      "description": null,
+      "author": null,
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": null,
+        "repository": "https://github.com/penpot/penpot-files/blob/main/Xero%20Emoji.penpot"
+      },
+      "licence": null,
+      "file": {
+        "url": "https://penpot.github.io/penpot-files/Xero%20Emoji.penpot",
+        "format": "penpot",
+        "bytes": 3444045,
+        "gitSha1": "30b4d1651803eb5b3944934a40e40f64e523b30a",
+        "container": "zip"
+      },
+      "cover": null,
+      "published": null,
+      "updated": null
+    },
+    {
       "id": "penpot-hub-xero-emoji",
       "name": "Xero Emoji",
       "provider": "penpot",
@@ -4284,7 +4420,13 @@
         "repository": null
       },
       "licence": null,
-      "file": null,
+      "file": {
+        "url": "https://github.com/penpot/penpot-files/Xero%20Emoji.penpot",
+        "format": "penpot",
+        "bytes": null,
+        "gitSha1": null,
+        "container": null
+      },
       "cover": "https://site-assets.plasmic.app/c46e84a46f2589acc06172d70bba3986.png",
       "published": "2026-11-21",
       "updated": "2026-11-21"
