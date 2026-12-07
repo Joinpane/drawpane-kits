@@ -725,6 +725,61 @@
       "updated": null
     },
     {
+      "id": "penpot-bulma-kit",
+      "name": "Bulma Kit",
+      "provider": "penpot",
+      "kind": "other",
+      "categories": [],
+      "description": null,
+      "author": null,
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": null,
+        "repository": "https://github.com/penpot/penpot-files/blob/main/Bulma%20Kit.penpot"
+      },
+      "licence": null,
+      "file": {
+        "url": "https://penpot.github.io/penpot-files/Bulma%20Kit.penpot",
+        "format": "penpot",
+        "bytes": 3131470,
+        "gitSha1": "a4e3df97d532f8a60b12425841b473fe1953e19c",
+        "container": "zip"
+      },
+      "cover": null,
+      "published": null,
+      "updated": null
+    },
+    {
+      "id": "penpot-hub-bulma-kit",
+      "name": "Bulma Kit",
+      "provider": "penpot",
+      "kind": "ui-kit",
+      "categories": [
+        "UI kits",
+        "Libraries"
+      ],
+      "description": "A Penpot design kit for Bulma CSS, built from the official bulma.css (v1.0.4). Every color, size, radius and spacing value was computed from the framework itself, and token names follow Bulma's CSS variables, so your designs map directly to Bulma classes and variables. Light and dark themes are based on design tokens and can be switched with one click. Made for designers and developers who build websites and apps with Bulma and want design files that match the code.",
+      "author": {
+        "name": "Nikola P"
+      },
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": "https://penpot.app/penpothub/libraries-templates/bulma-kit",
+        "repository": null
+      },
+      "licence": null,
+      "file": {
+        "url": "https://github.com/penpot/penpot-files/Bulma%20Kit.penpot",
+        "format": "penpot",
+        "bytes": null,
+        "gitSha1": null,
+        "container": null
+      },
+      "cover": "https://site-assets.plasmic.app/2a6e9020ebf8a0e9c61728532e6ab1be.jpg",
+      "published": "2026-12-06",
+      "updated": "2026-12-06"
+    },
+    {
       "id": "penpot-business-process-model-and-notation-bpmn-kit",
       "name": "Business Process Model and Notation",
       "provider": "penpot",
@@ -1481,6 +1536,31 @@
       "updated": null
     },
     {
+      "id": "penpot-digestseo-audit-findings-ui-kit",
+      "name": "DigestSEO Audit Findings UI Kit",
+      "provider": "penpot",
+      "kind": "other",
+      "categories": [],
+      "description": null,
+      "author": null,
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": null,
+        "repository": "https://github.com/penpot/penpot-files/blob/main/DigestSEO%20Audit%20Findings%20UI%20Kit.penpot"
+      },
+      "licence": null,
+      "file": {
+        "url": "https://penpot.github.io/penpot-files/DigestSEO%20Audit%20Findings%20UI%20Kit.penpot",
+        "format": "penpot",
+        "bytes": 599895,
+        "gitSha1": "308e030fe7a46f44d4b6897d40f6af2974f3ba09",
+        "container": "zip"
+      },
+      "cover": null,
+      "published": null,
+      "updated": null
+    },
+    {
       "id": "penpot-e-commerce-ui-figma-ecommerce-ui-kit-demo-version-community",
       "name": "Ecommerce UI Kit (Demo Version)",
       "provider": "penpot",
@@ -1865,6 +1945,34 @@
       "updated": "2026-08-25"
     },
     {
+      "id": "penpot-gds-design-system",
+      "name": "GDS Design System",
+      "provider": "penpot",
+      "kind": "other",
+      "categories": [],
+      "description": null,
+      "author": null,
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": null,
+        "repository": "https://github.com/penpot/penpot-files/blob/main/GDS%20Design%20System.penpot"
+      },
+      "licence": {
+        "text": "Contains GOV.UK Design System content, licensed under the Open Government Licence v3.0:\n\nhttps://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/\n\nThe GOV.UK Design System is Crown copyright. The colour palettes, typography\nscale, spacing scale, component designs and specification values reproduced in\nthis file are derived from govuk-frontend v6.5.1:\n\nhttps://github.com/alphagov/govuk-frontend/tree/v6.5.1\n\nAttribution statement:\n\n    Contains public sector information licensed under the Open Government\n    Licence v3.0.\n\nThe remainder of this file - the Penpot component structure, layout and token\narchitecture - is the work of its author and is licensed under the repository's\ndefault licence, Creative Commons Attribution 4.0 International.",
+        "url": "https://github.com/penpot/penpot-files/blob/main/GDS%20Design%20System.LICENSE"
+      },
+      "file": {
+        "url": "https://penpot.github.io/penpot-files/GDS%20Design%20System.penpot",
+        "format": "penpot",
+        "bytes": 5018217,
+        "gitSha1": "cd5a85ac7bd2a27a00d343c921448877e37a67b9",
+        "container": "zip"
+      },
+      "cover": null,
+      "published": null,
+      "updated": null
+    },
+    {
       "id": "penpot-gighub-locofy-sample-project",
       "name": "GigHub - Locofy Sample Project",
       "provider": "penpot",
@@ -2192,8 +2300,10 @@
       "id": "penpot-hub-idraaak-privacy-ui-kit",
       "name": "Idraaak Privacy UI Kit",
       "provider": "penpot",
-      "kind": "other",
-      "categories": [],
+      "kind": "ui-kit",
+      "categories": [
+        "UI kits"
+      ],
       "description": "An original bilingual privacy UI kit for explaining camera, microphone and location permissions and managing permission choices. Includes 14 illustrative mobile screens in Arabic RTL and English LTR, native editable text, reusable components, and a usage and CC BY 4.0 license page. Designed for app designers, product teams and privacy educators. These are illustrative design models, not official Android or iOS screens. AI assistance was used in drafting and implementation.",
       "author": {
         "name": "Idraaak"
@@ -2983,6 +3093,60 @@
       "updated": "2024-12-03"
     },
     {
+      "id": "penpot-hub-parcel-locker-checkout-kit",
+      "name": "Parcel Locker & Checkout Kit",
+      "provider": "penpot",
+      "kind": "ui-kit",
+      "categories": [
+        "UI kits"
+      ],
+      "description": "A checkout kit for online shops that deliver to parcel lockers. It covers the parts generic e-commerce kits leave out: choosing a locker, compartment sizes, pickup codes and tracking a parcel until it is collected.",
+      "author": {
+        "name": "Justas"
+      },
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": "https://penpot.app/penpothub/libraries-templates/parcel-locker-checkout-kit",
+        "repository": null
+      },
+      "licence": null,
+      "file": {
+        "url": "https://github.com/penpot/penpot-files/parcel-locker-checkout-kit.penpot",
+        "format": "penpot",
+        "bytes": null,
+        "gitSha1": null,
+        "container": null
+      },
+      "cover": "https://site-assets.plasmic.app/3a1248b959116e8f3888273149ff39ba.png",
+      "published": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "penpot-parcel-locker-checkout-kit",
+      "name": "parcel-locker-checkout-kit",
+      "provider": "penpot",
+      "kind": "other",
+      "categories": [],
+      "description": null,
+      "author": null,
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": null,
+        "repository": "https://github.com/penpot/penpot-files/blob/main/parcel-locker-checkout-kit.penpot"
+      },
+      "licence": null,
+      "file": {
+        "url": "https://penpot.github.io/penpot-files/parcel-locker-checkout-kit.penpot",
+        "format": "penpot",
+        "bytes": 1737546,
+        "gitSha1": "cdd6ac8fd583c86fc37c737285796596a57a9e42",
+        "container": "zip"
+      },
+      "cover": null,
+      "published": null,
+      "updated": null
+    },
+    {
       "id": "penpot-penpot-design-system-v2-1",
       "name": "Penpot - Design System v2.1",
       "provider": "penpot",
@@ -3570,6 +3734,31 @@
       "updated": "2026-10-10"
     },
     {
+      "id": "penpot-shadcn-ui-penpot",
+      "name": "Shadcn UI-Penpot",
+      "provider": "penpot",
+      "kind": "other",
+      "categories": [],
+      "description": null,
+      "author": null,
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": null,
+        "repository": "https://github.com/penpot/penpot-files/blob/main/Shadcn%20UI-Penpot.penpot"
+      },
+      "licence": null,
+      "file": {
+        "url": "https://penpot.github.io/penpot-files/Shadcn%20UI-Penpot.penpot",
+        "format": "penpot",
+        "bytes": 19645408,
+        "gitSha1": "0fa09721c04099f6fc3f4fe73a9c9873621b88a0",
+        "container": "zip"
+      },
+      "cover": null,
+      "published": null,
+      "updated": null
+    },
+    {
       "id": "penpot-shadcn-ui-for-penpot",
       "name": "shadcn_ui for Penpot",
       "provider": "penpot",
@@ -3804,6 +3993,31 @@
       "cover": "https://site-assets.plasmic.app/0d26fd1b1690eab2cbbe9a62419f3c05.png",
       "published": "2026-08-31",
       "updated": "2026-08-31"
+    },
+    {
+      "id": "penpot-template-research-project-timeline---storyboarding-redesign-2026-09-11",
+      "name": "Template-Research-Project-Timeline-_-Storyboarding-Redesign-2026-09-11",
+      "provider": "penpot",
+      "kind": "other",
+      "categories": [],
+      "description": null,
+      "author": null,
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": null,
+        "repository": "https://github.com/penpot/penpot-files/blob/main/Template-Research-Project-Timeline-_-Storyboarding-Redesign-2026-09-11.penpot"
+      },
+      "licence": null,
+      "file": {
+        "url": "https://penpot.github.io/penpot-files/Template-Research-Project-Timeline-_-Storyboarding-Redesign-2026-09-11.penpot",
+        "format": "penpot",
+        "bytes": 2172928,
+        "gitSha1": "85e13b5bbbdc0b83ec80045323eaba595a9bc2dc",
+        "container": "unknown"
+      },
+      "cover": null,
+      "published": null,
+      "updated": null
     },
     {
       "id": "penpot-original-full-website-design-process",
