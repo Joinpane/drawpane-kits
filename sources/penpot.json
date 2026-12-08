@@ -2300,10 +2300,8 @@
       "id": "penpot-hub-idraaak-privacy-ui-kit",
       "name": "Idraaak Privacy UI Kit",
       "provider": "penpot",
-      "kind": "ui-kit",
-      "categories": [
-        "UI kits"
-      ],
+      "kind": "other",
+      "categories": [],
       "description": "An original bilingual privacy UI kit for explaining camera, microphone and location permissions and managing permission choices. Includes 14 illustrative mobile screens in Arabic RTL and English LTR, native editable text, reusable components, and a usage and CC BY 4.0 license page. Designed for app designers, product teams and privacy educators. These are illustrative design models, not official Android or iOS screens. AI assistance was used in drafting and implementation.",
       "author": {
         "name": "Idraaak"
