@@ -769,7 +769,7 @@
       },
       "licence": null,
       "file": {
-        "url": "https://github.com/penpot/penpot-files/Bulma%20Kit.penpot",
+        "url": " https://penpot.github.io/penpot-files/Bulma%20Kit.penpot",
         "format": "penpot",
         "bytes": null,
         "gitSha1": null,
@@ -3109,7 +3109,7 @@
       },
       "licence": null,
       "file": {
-        "url": "https://github.com/penpot/penpot-files/parcel-locker-checkout-kit.penpot",
+        "url": " https://penpot.github.io/penpot-files/parcel-locker-checkout-kit.penpot",
         "format": "penpot",
         "bytes": null,
         "gitSha1": null,
@@ -4620,8 +4620,10 @@
       "id": "penpot-hub-xero-emoji",
       "name": "Xero Emoji",
       "provider": "penpot",
-      "kind": "other",
-      "categories": [],
+      "kind": "icons",
+      "categories": [
+        "Icon set"
+      ],
       "description": "30 frequently used emoji from Xero Emoji, an original set of all 3,963 fully-qualified emoji of Unicode 18.0, drawn by Max Infeld. Full set: https://github.com/maximusmaximus/xeroemoji  Demos: https://maximusmaximus.github.io/xeroemoji/demos/  License: CC BY 4.0, credit \"Xero Emoji by Max Infeld, CC BY 4.0\".",
       "author": {
         "name": "Max Infeld / Xerographer Fonts"
@@ -4633,7 +4635,7 @@
       },
       "licence": null,
       "file": {
-        "url": "https://github.com/penpot/penpot-files/Xero%20Emoji.penpot",
+        "url": " https://penpot.github.io/penpot-files/Xero%20Emoji.penpot",
         "format": "penpot",
         "bytes": null,
         "gitSha1": null,
