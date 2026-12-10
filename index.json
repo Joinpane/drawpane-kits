@@ -13,7 +13,7 @@
       "name": "Penpot's libraries and templates hub",
       "page": "https://penpot.app/penpothub/libraries-templates",
       "repository": "https://github.com/penpot/penpot-files",
-      "count": 162
+      "count": 164
     }
   ],
   "kits": [
@@ -215,6 +215,35 @@
       "cover": "https://site-assets.plasmic.app/c63be3570fa5b68c39da4f33f13ffba3.png",
       "published": "2026-10-11",
       "updated": "2026-10-11"
+    },
+    {
+      "id": "penpot-ai-canvas-line-icons",
+      "name": "AI Canvas Line Icons (298 free)",
+      "provider": "penpot",
+      "kind": "icons",
+      "categories": [
+        "Icon set"
+      ],
+      "description": "A free library of 298 Line icons from AI Canvas Icons, ready to use as Penpot components. Every icon is drawn on the same 24 px grid with a 1.5 px stroke and round caps, so they sit together cleanly in interfaces, dashboards and product designs. The icons are grouped by category (AI and code, arrows, files, commerce, media, interface and more), so you can find them quickly in the Assets panel. Made for UI and product designers who want a consistent, modern line icon set in Penpot. The full library of 1,000+ icons, with Duotone and Solid styles, is at aicanvas.me/icons. License: free for personal and commercial work under the AI Canvas Premium License, Section 11 (aicanvas.me/premium-license); keep the credit, and do not resell or redistribute the icons as a set.",
+      "author": {
+        "name": "AI Canvas"
+      },
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": "https://penpot.app/penpothub/libraries-templates/ai-canvas-line-icons-298-free",
+        "repository": "https://github.com/penpot/penpot-files/blob/main/ai-canvas-line-icons.penpot"
+      },
+      "licence": null,
+      "file": {
+        "url": "https://penpot.github.io/penpot-files/ai-canvas-line-icons.penpot",
+        "format": "penpot",
+        "bytes": 3702031,
+        "gitSha1": "c2ca1c5b795235fad4bcae4d67c89a685ee90bde",
+        "container": "zip"
+      },
+      "cover": "https://site-assets.plasmic.app/06de715a782d3814071ba15b7120de18.png",
+      "published": "2026-12-09",
+      "updated": "2026-12-09"
     },
     {
       "id": "penpot-ajeen-icons",
@@ -739,6 +768,35 @@
       "updated": null
     },
     {
+      "id": "penpot-brand-guidelines-template",
+      "name": "Brand Guidelines Template",
+      "provider": "penpot",
+      "kind": "template",
+      "categories": [
+        "Templates"
+      ],
+      "description": "A complete brand guidelines document, ready to fill in for a small business, a freelancer or a new product. 15 pages cover the logo, colors, typography, graphic elements and real applications. Every color, type style and the logo are shared library assets: change them once and the whole document follows. Made for designers and small teams who want a clear, professional brand book without starting from a blank page.",
+      "author": {
+        "name": "Mathieu Mari"
+      },
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": "https://penpot.app/penpothub/libraries-templates/brand-guidelines-template",
+        "repository": "https://github.com/penpot/penpot-files/blob/main/brand-guidelines-template.penpot"
+      },
+      "licence": null,
+      "file": {
+        "url": "https://penpot.github.io/penpot-files/brand-guidelines-template.penpot",
+        "format": "penpot",
+        "bytes": 554489,
+        "gitSha1": "1608f0a49da4926661f2b2faed9f3aef447edb53",
+        "container": "zip"
+      },
+      "cover": "https://site-assets.plasmic.app/2b1dc79e3648326657eb56e1b15f201e.png",
+      "published": "2026-12-09",
+      "updated": "2026-12-09"
+    },
+    {
       "id": "penpot-bulma-kit",
       "name": "Bulma Kit",
       "provider": "penpot",
@@ -918,8 +976,10 @@
       "id": "penpot-hub-classic-resume",
       "name": "Classic Resume",
       "provider": "penpot",
-      "kind": "other",
-      "categories": [],
+      "kind": "template",
+      "categories": [
+        "Templates"
+      ],
       "description": "A one-page resume with serif type, centered section headings over a thin rule, and education first. It comes in US Letter and A4.\n\nEvery line is a text layer you can type over, set in Gelasio, a free Google font that is metric compatible with Georgia. The page is built with flex layout, so when a line wraps or you duplicate a bullet, the rest of the page moves down by itself.\n\nThe layout is ATS-friendly: one main column, no tables and no icons, with dates and locations at the right end of the line they belong to. Both pages, exported to PDF from Penpot, were run through the open-source OpenResume parser, which read all 38 fields correctly.\n\nThis is the Penpot version of the Classic template from ReadableResume, where the same design is also available for Google Docs and Word. MIT License, with the full text on the Read me page in the file. The person, schools and companies in the sample are made up.",
       "author": {
         "name": "Super Lede"
@@ -931,7 +991,7 @@
       },
       "licence": null,
       "file": {
-        "url": "https://github.com/penpot/penpot-files/Classic-Resume-ReadableResume.penpot",
+        "url": " https://penpot.github.io/penpot-files/Classic-Resume-ReadableResume.penpot",
         "format": "penpot",
         "bytes": null,
         "gitSha1": null,
@@ -4634,10 +4694,8 @@
       "id": "penpot-hub-xero-emoji",
       "name": "Xero Emoji",
       "provider": "penpot",
-      "kind": "icons",
-      "categories": [
-        "Icon set"
-      ],
+      "kind": "other",
+      "categories": [],
       "description": "30 frequently used emoji from Xero Emoji, an original set of all 3,963 fully-qualified emoji of Unicode 18.0, drawn by Max Infeld. Full set: https://github.com/maximusmaximus/xeroemoji  Demos: https://maximusmaximus.github.io/xeroemoji/demos/  License: CC BY 4.0, credit \"Xero Emoji by Max Infeld, CC BY 4.0\".",
       "author": {
         "name": "Max Infeld / Xerographer Fonts"
@@ -4649,7 +4707,7 @@
       },
       "licence": null,
       "file": {
-        "url": " https://penpot.github.io/penpot-files/Xero%20Emoji.penpot",
+        "url": "https://github.com/penpot/penpot-files/Xero%20Emoji.penpot",
         "format": "penpot",
         "bytes": null,
         "gitSha1": null,
