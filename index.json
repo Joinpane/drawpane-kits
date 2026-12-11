@@ -976,10 +976,8 @@
       "id": "penpot-hub-classic-resume",
       "name": "Classic Resume",
       "provider": "penpot",
-      "kind": "template",
-      "categories": [
-        "Templates"
-      ],
+      "kind": "other",
+      "categories": [],
       "description": "A one-page resume with serif type, centered section headings over a thin rule, and education first. It comes in US Letter and A4.\n\nEvery line is a text layer you can type over, set in Gelasio, a free Google font that is metric compatible with Georgia. The page is built with flex layout, so when a line wraps or you duplicate a bullet, the rest of the page moves down by itself.\n\nThe layout is ATS-friendly: one main column, no tables and no icons, with dates and locations at the right end of the line they belong to. Both pages, exported to PDF from Penpot, were run through the open-source OpenResume parser, which read all 38 fields correctly.\n\nThis is the Penpot version of the Classic template from ReadableResume, where the same design is also available for Google Docs and Word. MIT License, with the full text on the Read me page in the file. The person, schools and companies in the sample are made up.",
       "author": {
         "name": "Super Lede"
@@ -991,7 +989,7 @@
       },
       "licence": null,
       "file": {
-        "url": " https://penpot.github.io/penpot-files/Classic-Resume-ReadableResume.penpot",
+        "url": "https://github.com/penpot/penpot-files/Classic-Resume-ReadableResume.penpot",
         "format": "penpot",
         "bytes": null,
         "gitSha1": null,
