@@ -13,7 +13,7 @@
       "name": "Penpot's libraries and templates hub",
       "page": "https://penpot.app/penpothub/libraries-templates",
       "repository": "https://github.com/penpot/penpot-files",
-      "count": 164
+      "count": 163
     }
   ],
   "kits": [
@@ -2372,8 +2372,10 @@
       "id": "penpot-hub-idraaak-privacy-ui-kit",
       "name": "Idraaak Privacy UI Kit",
       "provider": "penpot",
-      "kind": "other",
-      "categories": [],
+      "kind": "ui-kit",
+      "categories": [
+        "UI kits"
+      ],
       "description": "An original bilingual privacy UI kit for explaining camera, microphone and location permissions and managing permission choices. Includes 14 illustrative mobile screens in Arabic RTL and English LTR, native editable text, reusable components, and a usage and CC BY 4.0 license page. Designed for app designers, product teams and privacy educators. These are illustrative design models, not official Android or iOS screens. AI assistance was used in drafting and implementation.",
       "author": {
         "name": "Idraaak"
@@ -2385,7 +2387,7 @@
       },
       "licence": null,
       "file": {
-        "url": "https://github.com/penpot/penpot-files/Idraaak%20Privacy%20UI%20Kit.penpot",
+        "url": " https://penpot.github.io/penpot-files/Idraaak%20Privacy%20UI%20Kit.penpot",
         "format": "penpot",
         "bytes": null,
         "gitSha1": null,
@@ -3741,7 +3743,7 @@
       },
       "licence": null,
       "file": {
-        "url": " https://penpot.github.io/penpot-files/sauna-banya-icons.penpot",
+        "url": "https://github.com/penpot/penpot-files/sauna-banya-icons.penpot",
         "format": "penpot",
         "bytes": null,
         "gitSha1": null,
@@ -3854,7 +3856,7 @@
       "updated": null
     },
     {
-      "id": "penpot-hub-shadcn-ui-components",
+      "id": "penpot-shadcn-ui-design-system-community",
       "name": "shadcn/ui Components",
       "provider": "penpot",
       "kind": "ui-kit",
@@ -3869,15 +3871,15 @@
       "source": {
         "name": "Penpot's libraries and templates hub",
         "page": "https://penpot.app/penpothub/libraries-templates/shadcn-ui-components",
-        "repository": null
+        "repository": "https://github.com/penpot/penpot-files/blob/main/%40shadcn_ui%20-%20Design%20System%20(Community).penpot"
       },
       "licence": null,
       "file": {
-        "url": "https://github.com/penpot/penpot-files/@shadcn_ui%20-%20Design%20System%20(Community).penpot",
+        "url": "https://penpot.github.io/penpot-files/%40shadcn_ui%20-%20Design%20System%20(Community).penpot",
         "format": "penpot",
-        "bytes": null,
-        "gitSha1": null,
-        "container": null
+        "bytes": 13601606,
+        "gitSha1": "30c313938f6979efe1662521a43bee93dce9c5a5",
+        "container": "zip"
       },
       "cover": "https://site-assets.plasmic.app/5e7f80a4ee25d89ad4b4bbee78d52ac0.png",
       "published": "2026-11-17",
@@ -4288,35 +4290,6 @@
       "cover": "https://site-assets.plasmic.app/01d6a0e9acea02761b74cee42210d3d1.png",
       "published": "2025-12-22",
       "updated": "2025-12-22"
-    },
-    {
-      "id": "penpot-shadcn-ui-design-system-community",
-      "name": "UI Design System",
-      "provider": "penpot",
-      "kind": "ui-kit",
-      "categories": [
-        "Design system"
-      ],
-      "description": "Beautifully designed components built with Radix UI and Tailwind CSS. Accessible and customizable components that you can copy and paste into your apps. Free. Open Source. And Next.js 13 Ready. This file is the design companion to @shadcn's incredible new UI system. https://ui.shadcn.com/ Each component was painstakingly crafted to perfectly match the code implementation. Made with love by @skirano",
-      "author": {
-        "name": "Skirano"
-      },
-      "source": {
-        "name": "Penpot's libraries and templates hub",
-        "page": "https://penpot.app/penpothub/libraries-templates/ui-design-system",
-        "repository": "https://github.com/penpot/penpot-files/blob/main/%40shadcn_ui%20-%20Design%20System%20(Community).penpot"
-      },
-      "licence": null,
-      "file": {
-        "url": "https://penpot.github.io/penpot-files/%40shadcn_ui%20-%20Design%20System%20(Community).penpot",
-        "format": "penpot",
-        "bytes": 13601606,
-        "gitSha1": "30c313938f6979efe1662521a43bee93dce9c5a5",
-        "container": "zip"
-      },
-      "cover": "https://site-assets.plasmic.app/0d17bb205069aa7ba30ee875e986e413.png",
-      "published": "2026-05-04",
-      "updated": "2026-05-04"
     },
     {
       "id": "penpot-aws-amplify-ui-kit-community",
