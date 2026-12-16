@@ -1044,6 +1044,35 @@
       "updated": "2023-12-15"
     },
     {
+      "id": "penpot-hub-cold-plunge-sign-log-kit-4-print-ready-boards",
+      "name": "Cold Plunge Sign & Log Kit — 4 print-ready boards",
+      "provider": "penpot",
+      "kind": "template",
+      "categories": [
+        "Templates"
+      ],
+      "description": "A small print template for a home or studio cold plunge corner. Made by DIVELUX Wellness (diveluxwellness.com), a US store for portable cold plunge tubs, water chillers, portable saunas and red light therapy.Four editable boards plus a cover: an A4 wall sign with seven house rules in large type, an A4 session log (date, water temperature, time in, how it felt, warm-up), an A4 water care log (pH, sanitizer, filter, water change) and a small &deg;F to &deg;C card. Six named colors are saved in the file, so you can recolor it to match a gym or spa brand.Useful for gym and spa owners, sauna studios and people with a tub at home. The text and layout were made with help from an AI tool and drawn by a small open source Penpot plugin. Free for personal and commercial use under CC BY 4.0. For general education only, not medical advice.",
+      "author": {
+        "name": "DIVELUX Wellness"
+      },
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": "https://penpot.app/penpothub/libraries-templates/cold-plunge-sign-log-kit-4-print-ready-boards",
+        "repository": null
+      },
+      "licence": null,
+      "file": {
+        "url": "  https://penpot.github.io/penpot-files/cold-plunge-sign-log-kit.penpot",
+        "format": "penpot",
+        "bytes": null,
+        "gitSha1": null,
+        "container": null
+      },
+      "cover": "https://site-assets.plasmic.app/1b0fc874059a67bd50a7c70ba8aba7e7.png",
+      "published": "2026-12-14",
+      "updated": "2026-12-14"
+    },
+    {
       "id": "penpot-color-palette-kit-color-assets-v1",
       "name": "Color palette kit - Color assets edition",
       "provider": "penpot",
@@ -2358,10 +2387,8 @@
       "id": "penpot-hub-idraaak-privacy-ui-kit",
       "name": "Idraaak Privacy UI Kit",
       "provider": "penpot",
-      "kind": "ui-kit",
-      "categories": [
-        "UI kits"
-      ],
+      "kind": "other",
+      "categories": [],
       "description": "An original bilingual privacy UI kit for explaining camera, microphone and location permissions and managing permission choices. Includes 14 illustrative mobile screens in Arabic RTL and English LTR, native editable text, reusable components, and a usage and CC BY 4.0 license page. Designed for app designers, product teams and privacy educators. These are illustrative design models, not official Android or iOS screens. AI assistance was used in drafting and implementation.",
       "author": {
         "name": "Idraaak"
@@ -2373,7 +2400,7 @@
       },
       "licence": null,
       "file": {
-        "url": " https://penpot.github.io/penpot-files/Idraaak%20Privacy%20UI%20Kit.penpot",
+        "url": "https://github.com/penpot/penpot-files/Idraaak%20Privacy%20UI%20Kit.penpot",
         "format": "penpot",
         "bytes": null,
         "gitSha1": null,
@@ -3842,7 +3869,7 @@
       "updated": null
     },
     {
-      "id": "penpot-shadcn-ui-design-system-community",
+      "id": "penpot-hub-shadcn-ui-components",
       "name": "shadcn/ui Components",
       "provider": "penpot",
       "kind": "ui-kit",
@@ -3857,15 +3884,15 @@
       "source": {
         "name": "Penpot's libraries and templates hub",
         "page": "https://penpot.app/penpothub/libraries-templates/shadcn-ui-components",
-        "repository": "https://github.com/penpot/penpot-files/blob/main/%40shadcn_ui%20-%20Design%20System%20(Community).penpot"
+        "repository": null
       },
       "licence": null,
       "file": {
-        "url": "https://penpot.github.io/penpot-files/%40shadcn_ui%20-%20Design%20System%20(Community).penpot",
+        "url": "https://github.com/penpot/penpot-files/@shadcn_ui%20-%20Design%20System%20(Community).penpot",
         "format": "penpot",
-        "bytes": 13601606,
-        "gitSha1": "30c313938f6979efe1662521a43bee93dce9c5a5",
-        "container": "zip"
+        "bytes": null,
+        "gitSha1": null,
+        "container": null
       },
       "cover": "https://site-assets.plasmic.app/5e7f80a4ee25d89ad4b4bbee78d52ac0.png",
       "published": "2026-11-17",
@@ -4276,6 +4303,35 @@
       "cover": "https://site-assets.plasmic.app/01d6a0e9acea02761b74cee42210d3d1.png",
       "published": "2025-12-22",
       "updated": "2025-12-22"
+    },
+    {
+      "id": "penpot-shadcn-ui-design-system-community",
+      "name": "UI Design System",
+      "provider": "penpot",
+      "kind": "ui-kit",
+      "categories": [
+        "Design system"
+      ],
+      "description": "Beautifully designed components built with Radix UI and Tailwind CSS. Accessible and customizable components that you can copy and paste into your apps. Free. Open Source. And Next.js 13 Ready. This file is the design companion to @shadcn's incredible new UI system. https://ui.shadcn.com/ Each component was painstakingly crafted to perfectly match the code implementation. Made with love by @skirano",
+      "author": {
+        "name": "Skirano"
+      },
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": "https://penpot.app/penpothub/libraries-templates/ui-design-system",
+        "repository": "https://github.com/penpot/penpot-files/blob/main/%40shadcn_ui%20-%20Design%20System%20(Community).penpot"
+      },
+      "licence": null,
+      "file": {
+        "url": "https://penpot.github.io/penpot-files/%40shadcn_ui%20-%20Design%20System%20(Community).penpot",
+        "format": "penpot",
+        "bytes": 13601606,
+        "gitSha1": "30c313938f6979efe1662521a43bee93dce9c5a5",
+        "container": "zip"
+      },
+      "cover": "https://site-assets.plasmic.app/0d17bb205069aa7ba30ee875e986e413.png",
+      "published": "2026-05-04",
+      "updated": "2026-05-04"
     },
     {
       "id": "penpot-aws-amplify-ui-kit-community",
