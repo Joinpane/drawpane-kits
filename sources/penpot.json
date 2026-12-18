@@ -3797,8 +3797,10 @@
       "id": "penpot-hub-sewlore-sewing-symbols-and-measurement-diagrams",
       "name": "Sewlore Sewing Symbols and Measurement Diagrams",
       "provider": "penpot",
-      "kind": "other",
-      "categories": [],
+      "kind": "icons",
+      "categories": [
+        "Icon set"
+      ],
       "description": "A native Penpot library for sewing pattern annotation and measurement explanations. Twelve reusable components cover grainlines, fold lines, notches, darts, drill marks, buttons, dimension arrows and cutting/seam lines. Six pages include a cover, symbol sheet, annotated pattern example, measurement diagrams, component sources and a native editable usage note. Component geometry is native and editable; labels imported from SVG remain SVG text. Examples are illustrative calculations, not empirical fabric tests. Design and documentation were AI assisted. Released by Sewlore under Creative Commons Attribution 4.0 (CC BY 4.0).",
       "author": {
         "name": "Sewlore"
@@ -3810,7 +3812,7 @@
       },
       "licence": null,
       "file": {
-        "url": "https://github.com/penpot/penpot-files/native-export-about-fixed.penpot",
+        "url": " https://penpot.github.io/penpot-files/native-export-about-fixed.penpot",
         "format": "penpot",
         "bytes": null,
         "gitSha1": null,
@@ -4680,8 +4682,10 @@
       "id": "penpot-hub-xero-emoji",
       "name": "Xero Emoji",
       "provider": "penpot",
-      "kind": "other",
-      "categories": [],
+      "kind": "icons",
+      "categories": [
+        "Icon set"
+      ],
       "description": "30 frequently used emoji from Xero Emoji, an original set of all 3,963 fully-qualified emoji of Unicode 18.0, drawn by Max Infeld. Full set: https://github.com/maximusmaximus/xeroemoji  Demos: https://maximusmaximus.github.io/xeroemoji/demos/  License: CC BY 4.0, credit \"Xero Emoji by Max Infeld, CC BY 4.0\".",
       "author": {
         "name": "Max Infeld / Xerographer Fonts"
@@ -4693,7 +4697,7 @@
       },
       "licence": null,
       "file": {
-        "url": "https://github.com/penpot/penpot-files/Xero%20Emoji.penpot",
+        "url": " https://penpot.github.io/penpot-files/Xero%20Emoji.penpot",
         "format": "penpot",
         "bytes": null,
         "gitSha1": null,
