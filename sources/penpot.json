@@ -1044,7 +1044,7 @@
       "updated": "2023-12-15"
     },
     {
-      "id": "penpot-hub-cold-plunge-sign-log-kit-4-print-ready-boards",
+      "id": "penpot-cold-plunge-sign-log-kit",
       "name": "Cold Plunge Sign & Log Kit — 4 print-ready boards",
       "provider": "penpot",
       "kind": "template",
@@ -1058,15 +1058,15 @@
       "source": {
         "name": "Penpot's libraries and templates hub",
         "page": "https://penpot.app/penpothub/libraries-templates/cold-plunge-sign-log-kit-4-print-ready-boards",
-        "repository": null
+        "repository": "https://github.com/penpot/penpot-files/blob/main/cold-plunge-sign-log-kit.penpot"
       },
       "licence": null,
       "file": {
-        "url": "  https://penpot.github.io/penpot-files/cold-plunge-sign-log-kit.penpot",
+        "url": "https://penpot.github.io/penpot-files/cold-plunge-sign-log-kit.penpot",
         "format": "penpot",
-        "bytes": null,
-        "gitSha1": null,
-        "container": null
+        "bytes": 584587,
+        "gitSha1": "6038c1e59753edf899a38fd8106a7d0af4b7d1fd",
+        "container": "zip"
       },
       "cover": "https://site-assets.plasmic.app/1b0fc874059a67bd50a7c70ba8aba7e7.png",
       "published": "2026-12-14",
@@ -4133,6 +4133,35 @@
       "cover": "https://site-assets.plasmic.app/8b9e6628bfcea8b0ae7df8baae6d4b3a.png",
       "published": "2025-07-29",
       "updated": "2025-07-29"
+    },
+    {
+      "id": "penpot-three-shots",
+      "name": "Three-shot storyboard: Last Ferry",
+      "provider": "penpot",
+      "kind": "template",
+      "categories": [
+        "Templates"
+      ],
+      "description": "Plan a ten-second sequence in three illustrated panels. Follow a ferry across a bay at sunset, from a wide establishing shot to a close view of the wake. Each grouped scene pairs a time range with one action, one camera cue and one sound cue. Duplicate a group to extend the sequence, rearrange the vector scenery or replace the example captions with your own notes. Designed for motion designers, student filmmakers and small video teams.",
+      "author": {
+        "name": "Seedancer"
+      },
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": "https://penpot.app/penpothub/libraries-templates/three-shot-storyboard-last-ferry",
+        "repository": "https://github.com/penpot/penpot-files/blob/main/three-shots.penpot"
+      },
+      "licence": null,
+      "file": {
+        "url": "https://penpot.github.io/penpot-files/three-shots.penpot",
+        "format": "penpot",
+        "bytes": 88868,
+        "gitSha1": "556a8449d475fef85047059380328cfe3082f2f4",
+        "container": "zip"
+      },
+      "cover": "https://site-assets.plasmic.app/c742cd1b6a0b3982b92effc240680e6f.png",
+      "published": "2026-12-19",
+      "updated": "2026-12-19"
     },
     {
       "id": "penpot-tokens-starter-kit",
