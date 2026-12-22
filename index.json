@@ -1025,6 +1025,35 @@
       "updated": null
     },
     {
+      "id": "penpot-hub-client-results-ai-ready-case-study-kit",
+      "name": "Client Results — AI-Ready Case Study Kit",
+      "provider": "penpot",
+      "kind": "template",
+      "categories": [
+        "Templates"
+      ],
+      "description": "A case study library for agency designers and content teams. Pair each result with its baseline, time period, source and limitations so the claim stays clear when quoted. Use the awaiting-results cards when a project has shipped but data is still coming in. All workshop booking figures are fictional. Includes desktop and mobile designs, an internal evidence log and a publishing checklist. Licensed under CC BY 4.0.",
+      "author": {
+        "name": "AEO Inspector"
+      },
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": "https://penpot.app/penpothub/libraries-templates/client-results-ai-ready-case-study-kit",
+        "repository": null
+      },
+      "licence": null,
+      "file": {
+        "url": "https://penpot.github.io/penpot-files/client-results.penpot",
+        "format": "penpot",
+        "bytes": null,
+        "gitSha1": null,
+        "container": null
+      },
+      "cover": "https://site-assets.plasmic.app/b53c6cdbceee1222f95048c720ed9ba1.png",
+      "published": "2026-12-22",
+      "updated": "2026-12-22"
+    },
+    {
       "id": "penpot-cocomaterial",
       "name": "Cocomaterial",
       "provider": "penpot",
@@ -3883,7 +3912,7 @@
       "updated": null
     },
     {
-      "id": "penpot-hub-shadcn-ui-components",
+      "id": "penpot-shadcn-ui-design-system-community",
       "name": "shadcn/ui Components",
       "provider": "penpot",
       "kind": "ui-kit",
@@ -3898,15 +3927,15 @@
       "source": {
         "name": "Penpot's libraries and templates hub",
         "page": "https://penpot.app/penpothub/libraries-templates/shadcn-ui-components",
-        "repository": null
+        "repository": "https://github.com/penpot/penpot-files/blob/main/%40shadcn_ui%20-%20Design%20System%20(Community).penpot"
       },
       "licence": null,
       "file": {
-        "url": "https://github.com/penpot/penpot-files/@shadcn_ui%20-%20Design%20System%20(Community).penpot",
+        "url": "https://penpot.github.io/penpot-files/%40shadcn_ui%20-%20Design%20System%20(Community).penpot",
         "format": "penpot",
-        "bytes": null,
-        "gitSha1": null,
-        "container": null
+        "bytes": 13601606,
+        "gitSha1": "30c313938f6979efe1662521a43bee93dce9c5a5",
+        "container": "zip"
       },
       "cover": "https://site-assets.plasmic.app/5e7f80a4ee25d89ad4b4bbee78d52ac0.png",
       "published": "2026-11-17",
@@ -4348,35 +4377,6 @@
       "updated": "2025-12-22"
     },
     {
-      "id": "penpot-shadcn-ui-design-system-community",
-      "name": "UI Design System",
-      "provider": "penpot",
-      "kind": "ui-kit",
-      "categories": [
-        "Design system"
-      ],
-      "description": "Beautifully designed components built with Radix UI and Tailwind CSS. Accessible and customizable components that you can copy and paste into your apps. Free. Open Source. And Next.js 13 Ready. This file is the design companion to @shadcn's incredible new UI system. https://ui.shadcn.com/ Each component was painstakingly crafted to perfectly match the code implementation. Made with love by @skirano",
-      "author": {
-        "name": "Skirano"
-      },
-      "source": {
-        "name": "Penpot's libraries and templates hub",
-        "page": "https://penpot.app/penpothub/libraries-templates/ui-design-system",
-        "repository": "https://github.com/penpot/penpot-files/blob/main/%40shadcn_ui%20-%20Design%20System%20(Community).penpot"
-      },
-      "licence": null,
-      "file": {
-        "url": "https://penpot.github.io/penpot-files/%40shadcn_ui%20-%20Design%20System%20(Community).penpot",
-        "format": "penpot",
-        "bytes": 13601606,
-        "gitSha1": "30c313938f6979efe1662521a43bee93dce9c5a5",
-        "container": "zip"
-      },
-      "cover": "https://site-assets.plasmic.app/0d17bb205069aa7ba30ee875e986e413.png",
-      "published": "2026-05-04",
-      "updated": "2026-05-04"
-    },
-    {
       "id": "penpot-aws-amplify-ui-kit-community",
       "name": "UI Kit for AWS Amplify",
       "provider": "penpot",
@@ -4750,8 +4750,10 @@
       "id": "penpot-hub-xero-emoji",
       "name": "Xero Emoji",
       "provider": "penpot",
-      "kind": "other",
-      "categories": [],
+      "kind": "icons",
+      "categories": [
+        "Icon set"
+      ],
       "description": "30 frequently used emoji from Xero Emoji, an original set of all 3,963 fully-qualified emoji of Unicode 18.0, drawn by Max Infeld. Full set: https://github.com/maximusmaximus/xeroemoji  Demos: https://maximusmaximus.github.io/xeroemoji/demos/  License: CC BY 4.0, credit \"Xero Emoji by Max Infeld, CC BY 4.0\".",
       "author": {
         "name": "Max Infeld / Xerographer Fonts"
@@ -4763,7 +4765,7 @@
       },
       "licence": null,
       "file": {
-        "url": "https://github.com/penpot/penpot-files/Xero%20Emoji.penpot",
+        "url": " https://penpot.github.io/penpot-files/Xero%20Emoji.penpot",
         "format": "penpot",
         "bytes": null,
         "gitSha1": null,
