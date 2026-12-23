@@ -179,8 +179,10 @@
       "id": "penpot-hub-accessory-measurement-closure-kit-lunarness",
       "name": "Accessory Measurement & Closure Kit — Lunarness",
       "provider": "penpot",
-      "kind": "other",
-      "categories": [],
+      "kind": "icons",
+      "categories": [
+        "Icon set"
+      ],
       "description": "A native editable Penpot template for accessory designers, stylists and learning resources. Three pages contain a 16:9 cover, a 12-symbol vector reference sheet and a measurement-method handoff diagram. Two native components make the reference sheet and handoff diagram reusable. Two visible source hotspots on the handoff page open the Lunarness size guide and worked sizing calculator through native click interactions. Symbols distinguish linear span, wrap path, endpoints, closure frame, tongue, adjuster, D-ring, extender links, hole pitch, alignment, method record and withheld comparisons. Original geometry and layouts are CC BY 4.0. All drawings are illustrative: no verified product dimensions, mechanical safety or compatibility claims. Fitting context: https://lunarness.com/pages/size-guide and https://lunarness.com/pages/harness-size-calculator.",
       "author": {
         "name": "Lunarness"
@@ -192,7 +194,7 @@
       },
       "licence": null,
       "file": {
-        "url": "https://github.com/penpot/penpot-files/lunarness-accessory-measurement-closure-kit-interactive.penpot",
+        "url": " https://penpot.github.io/penpot-files/lunarness-accessory-measurement-closure-kit-interactive.penpot",
         "format": "penpot",
         "bytes": null,
         "gitSha1": null,
@@ -897,6 +899,54 @@
       "updated": "2026-06-05"
     },
     {
+      "id": "penpot-hub-career-change-resume-resumes-ats",
+      "name": "Career Change Resume – Resumes ATS",
+      "provider": "penpot",
+      "kind": "template",
+      "categories": [
+        "Templates"
+      ],
+      "description": "A one-page US Letter resume designed for career changers. It uses a single column, separate editable text layers, and a fictional customer-service-to-operations example. The cover and a practical editing checklist are included. The template is original, free to reuse under CC BY 4.0, and was opened and reviewed in Penpot after import.",
+      "author": {
+        "name": "Resumes ATS"
+      },
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": "https://penpot.app/penpothub/libraries-templates/career-change-resume-resumes-ats",
+        "repository": null
+      },
+      "licence": null,
+      "file": null,
+      "cover": "https://site-assets.plasmic.app/ecc851204edc4cd4258f9d1211d1b91a.png",
+      "published": "2026-12-22",
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "penpot-career-change-resume-verified",
+      "name": "career-change-resume-verified",
+      "provider": "penpot",
+      "kind": "other",
+      "categories": [],
+      "description": null,
+      "author": null,
+      "source": {
+        "name": "Penpot's libraries and templates hub",
+        "page": null,
+        "repository": "https://github.com/penpot/penpot-files/blob/main/career-change-resume-verified.penpot"
+      },
+      "licence": null,
+      "file": {
+        "url": "https://penpot.github.io/penpot-files/career-change-resume-verified.penpot",
+        "format": "penpot",
+        "bytes": 502356,
+        "gitSha1": "b34ffd99182c303f5677b4e7af0d143fba7defd4",
+        "container": "zip"
+      },
+      "cover": null,
+      "published": null,
+      "updated": null
+    },
+    {
       "id": "penpot-cartas-creativas",
       "name": "Cartas creativas",
       "provider": "penpot",
@@ -962,8 +1012,10 @@
       "id": "penpot-hub-classic-resume",
       "name": "Classic Resume",
       "provider": "penpot",
-      "kind": "other",
-      "categories": [],
+      "kind": "template",
+      "categories": [
+        "Templates"
+      ],
       "description": "A one-page resume with serif type, centered section headings over a thin rule, and education first. It comes in US Letter and A4.\n\nEvery line is a text layer you can type over, set in Gelasio, a free Google font that is metric compatible with Georgia. The page is built with flex layout, so when a line wraps or you duplicate a bullet, the rest of the page moves down by itself.\n\nThe layout is ATS-friendly: one main column, no tables and no icons, with dates and locations at the right end of the line they belong to. Both pages, exported to PDF from Penpot, were run through the open-source OpenResume parser, which read all 38 fields correctly.\n\nThis is the Penpot version of the Classic template from ReadableResume, where the same design is also available for Google Docs and Word. MIT License, with the full text on the Read me page in the file. The person, schools and companies in the sample are made up.",
       "author": {
         "name": "Super Lede"
@@ -975,7 +1027,7 @@
       },
       "licence": null,
       "file": {
-        "url": "https://github.com/penpot/penpot-files/Classic-Resume-ReadableResume.penpot",
+        "url": " https://penpot.github.io/penpot-files/Classic-Resume-ReadableResume.penpot",
         "format": "penpot",
         "bytes": null,
         "gitSha1": null,
@@ -2416,8 +2468,10 @@
       "id": "penpot-hub-idraaak-privacy-ui-kit",
       "name": "Idraaak Privacy UI Kit",
       "provider": "penpot",
-      "kind": "other",
-      "categories": [],
+      "kind": "ui-kit",
+      "categories": [
+        "UI kits"
+      ],
       "description": "An original bilingual privacy UI kit for explaining camera, microphone and location permissions and managing permission choices. Includes 14 illustrative mobile screens in Arabic RTL and English LTR, native editable text, reusable components, and a usage and CC BY 4.0 license page. Designed for app designers, product teams and privacy educators. These are illustrative design models, not official Android or iOS screens. AI assistance was used in drafting and implementation.",
       "author": {
         "name": "Idraaak"
@@ -2429,7 +2483,7 @@
       },
       "licence": null,
       "file": {
-        "url": "https://github.com/penpot/penpot-files/Idraaak%20Privacy%20UI%20Kit.penpot",
+        "url": " https://penpot.github.io/penpot-files/Idraaak%20Privacy%20UI%20Kit.penpot",
         "format": "penpot",
         "bytes": null,
         "gitSha1": null,
@@ -3785,7 +3839,7 @@
       },
       "licence": null,
       "file": {
-        "url": "https://github.com/penpot/penpot-files/sauna-banya-icons.penpot",
+        "url": " https://penpot.github.io/penpot-files/sauna-banya-icons.penpot",
         "format": "penpot",
         "bytes": null,
         "gitSha1": null,
@@ -3824,8 +3878,10 @@
       "id": "penpot-hub-sewlore-sewing-symbols-and-measurement-diagrams",
       "name": "Sewlore Sewing Symbols and Measurement Diagrams",
       "provider": "penpot",
-      "kind": "other",
-      "categories": [],
+      "kind": "icons",
+      "categories": [
+        "Icon set"
+      ],
       "description": "A native Penpot library for sewing pattern annotation and measurement explanations. Twelve reusable components cover grainlines, fold lines, notches, darts, drill marks, buttons, dimension arrows and cutting/seam lines. Six pages include a cover, symbol sheet, annotated pattern example, measurement diagrams, component sources and a native editable usage note. Component geometry is native and editable; labels imported from SVG remain SVG text. Examples are illustrative calculations, not empirical fabric tests. Design and documentation were AI assisted. Released by Sewlore under Creative Commons Attribution 4.0 (CC BY 4.0).",
       "author": {
         "name": "Sewlore"
@@ -3837,7 +3893,7 @@
       },
       "licence": null,
       "file": {
-        "url": "https://github.com/penpot/penpot-files/native-export-about-fixed.penpot",
+        "url": " https://penpot.github.io/penpot-files/native-export-about-fixed.penpot",
         "format": "penpot",
         "bytes": null,
         "gitSha1": null,
